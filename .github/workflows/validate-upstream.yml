@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   validate:
-    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/quantum-agent-validation-suite.yml@main
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/quantum-agent-validation-suite.yml@bf25df1e61db9e29b8a08de8ca78ecb061bc93a9
     with:
       source_ref: 06fa92bcaf3520315917ec71388454bb4793febb
       validator_id: quantum-pipeline-simulation-demo

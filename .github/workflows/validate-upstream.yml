@@ -1,0 +1,14 @@
+name: Validate quantum pipeline simulation demo
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/quantum-agent-validation-suite.yml@main
+    with:
+      source_ref: 06fa92bcaf3520315917ec71388454bb4793febb
+      validator_id: quantum-pipeline-simulation-demo
